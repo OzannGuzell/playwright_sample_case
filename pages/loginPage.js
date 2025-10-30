@@ -21,8 +21,8 @@ class LoginPage extends BasePage {
 
   async enterCredentials() {
     await this.verifyLogin.click();
-    await this.usernameInput.fill('10648792'); 
-    await this.passwordInput.fill('.Test1234.'); 
+    await this.usernameInput.fill('username'); 
+    await this.passwordInput.fill('password'); 
   }
 
   async submitLogin() {
